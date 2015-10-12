@@ -11,4 +11,4 @@ attractive, such that someone could feel comfortable presenting it as is?*
   applications.
 * In cases where the forecolor and backcolor are insufficient or inappropriate,
   does the component use default colors that are monochromatic, or otherwise
-  restrained? (Also see [Redundant color](Redundant-Color.)
+  restrained? (Also see [Redundant color](Redundant-Color).)
