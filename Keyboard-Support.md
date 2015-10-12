@@ -7,4 +7,4 @@
 [This article is a stub, and is not yet complete.]
 
 * A component's keyboard shortcuts should generally only apply when the
-  component has focus. See [[Local Effects]].
+  component has focus. See [Local Effects](Local-Effects).
