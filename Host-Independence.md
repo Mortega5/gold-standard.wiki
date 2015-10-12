@@ -11,4 +11,4 @@ particular host. Even a `<li>` found outside its normal `<ul>` or `<ol>` context
 still render as a list item. At a minimum, a component that finds itself inside
 an unexpected host type should avoid throwing exceptions. Keep in mind that
 components can be subclassed, so even a compatible host could have an unexpected
-tag. (See [[Subclassing]].)
+tag. (See [Subclassable](Subclassable).)
