@@ -8,7 +8,7 @@ Does the component's DOM structure reflect the relationship between elements, su
 
 Assistive technologies such as screen readers rely on DOM structure to decide what elements are worth describing to the user, and in what order that information should be displayed. These operations rely on the DOM structure reflecting the meaningful relationship between elements.
 
-DOM structure is also used to determine tab order. See [[Focusable]].
+DOM structure is also used to determine tab order. See [Focusable](Focusable).
 
 Also need to consider order of `<content>` elements whose `select="..."` clauses may move elements into a visual presentation which differs radically from their DOM order.
 
