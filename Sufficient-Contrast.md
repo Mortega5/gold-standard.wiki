@@ -8,4 +8,4 @@
 
 * Use a color contrast checker.
 
-See also [[High Contrast]].
+See also [High Contrast](High-Contrast).
