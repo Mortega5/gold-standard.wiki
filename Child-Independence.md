@@ -11,4 +11,4 @@ It’s fine for a component to treat certain types of children specially (e.g., 
 but if a component treats all its children in the same general way, it’s
 preferable if children can be of any element type. Keep in mind that components
 can be subclassed, so avoid expressing an expectation that a child will always
-have a particular tag. (See [Subclassing](Subclassing).)
+have a particular tag. (See [Subclassable](Subclassable).)
