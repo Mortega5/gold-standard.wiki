@@ -87,18 +87,3 @@ To `<count-children>`, the value of its `children` property is an element list c
 # Traversing content
 
 What's really wanted is a way to traverse the complete set of children, including any degree of reprojection.
-
-```
-  # TODO: Verify that this works
-  get count() {
-    total = 0;
-    Array.prototype.forEach.call(this.children, function(child) {
-      if (child instanceof HTMLContentElement) {
-        count += child.getDistributedNotes().length;
-      } else {
-        count++;
-      }
-    });
-    return total;
-  }
-```
